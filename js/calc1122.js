@@ -605,7 +605,7 @@ function calcSalario(form) {
     var anuenio = (form.numAnuenio.value / 100) * vencimento;
 
     var alimentacao = form.alim.checked ? valorAlim(periodo) : 0;
-    var fronteira = form.fronteira.checked ? 191 * form.frontDias.value : 0;
+    var fronteira = 0;//form.fronteira.checked ? 191 * form.frontDias.value : 0;
 
     if (ftcarga == 0.5) {
         alimentacao = alimentacao / 2;
